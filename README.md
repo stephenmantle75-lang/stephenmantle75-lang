@@ -40,8 +40,7 @@ open so the work is checkable.
 [![Apify](https://img.shields.io/badge/Apify-00AEEF?style=flat-square&logo=apify&logoColor=white)](https://apify.com/)
 [![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white)](https://obsidian.md/)
 
-Research and agent tools: Claude · Codex · Exa · Firecrawl · xAI · Supadata · Sequential Thinking
-
+Research and agent tools: Claude · Codex · Exa · Firecrawl · Ollama
 ## Currently building
 
 Websites, AI-assisted workflows, research systems, dashboards, and tools that connect information to practical action.
