@@ -1,8 +1,11 @@
 # Stephen Mantle
 
-### Website designer and builder working across digital products, AI workflows, and practical operating systems.
+### Operations background in luxury retail — now designing and building the software side.
 
-I design and build useful websites, dashboards, research systems, and AI-assisted workflows that help people make better decisions and get work done.
+Came from luxury retail operations: distribution planning, product launches, and
+cross-team delivery. Today I build websites, dashboards, and
+AI-assisted workflows that connect information to decisions — and I run them in the
+open so the work is checkable.
 
 ## Languages and tools
 
