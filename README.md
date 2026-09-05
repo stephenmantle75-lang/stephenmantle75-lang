@@ -1,11 +1,8 @@
 # Stephen Mantle
 
-### Operations background in luxury retail — now designing and building the software side.
+### Solo Builder | Vibe Coding | Automations 
 
-Came from luxury retail operations: distribution planning, product launches, and
-cross-team delivery. Today I build websites, dashboards, and
-AI-assisted workflows that connect information to decisions — and I run them in the
-open so the work is checkable.
+Start every idea and task as a project in Linear.  Not a developer but use simple techniques to check code and keep everything secure. Design and build websites that no new code touches a live URL without going through a CI/CD pipeline through GitHub Actions and Vercel preview.
 
 ## Languages and tools
 
