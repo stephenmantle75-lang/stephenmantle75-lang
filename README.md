@@ -1,8 +1,7 @@
 # Stephen Mantle
 
-### Solo Builder | Vibe Coding | Automations 
-
-Start every idea and task as a project in Linear.  Not a developer but use simple techniques to check code and keep everything secure. Design and build websites that no new code touches a live URL without going through a CI/CD pipeline through GitHub Actions and Vercel preview.
+### Solo Builder
+Building websites, local ICM-structure for agentic AI
 
 ## Languages and tools
 
