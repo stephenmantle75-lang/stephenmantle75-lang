@@ -1,6 +1,6 @@
 # Stephen Mantle
 
-### Solo Builder
+
 Building websites, local ICM-structure for agentic AI
 
 ## Languages and tools
@@ -36,14 +36,9 @@ Building websites, local ICM-structure for agentic AI
 [![Apify](https://img.shields.io/badge/Apify-00AEEF?style=flat-square&logo=apify&logoColor=white)](https://apify.com/)
 [![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white)](https://obsidian.md/)
 
-Research and agent tools: Claude · Codex · Exa · Firecrawl · Ollama
-## Currently building
 
-Websites, AI-assisted workflows, research systems, dashboards, and tools that connect information to practical action.
 
-## Selected public work
 
-[AEO LOOP](https://github.com/stephenmantle75-lang/AEO-LOOP)
 
 ## Connect with me
 
